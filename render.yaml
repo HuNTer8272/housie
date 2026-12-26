@@ -1,0 +1,13 @@
+# Render Blueprint: one free web service running the Next app and the Socket.io game server.
+services:
+  - type: web
+    name: housie
+    runtime: node
+    plan: free
+    # Dev dependencies (TypeScript, types) are needed for `next build`.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
