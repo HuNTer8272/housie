@@ -58,16 +58,6 @@ Friends on the same Wi-Fi can join at `http://<your-computer's-IP>:3000`.
 
 Other scripts: `npm test` runs the game-rule tests, and `npm run typecheck` checks types.
 
-## Deploy for free
-
-The game needs one long-running server for its live connections, so serverless hosts such as Vercel or Netlify won't work. [Render](https://render.com)'s free web service does, and this repo includes a `render.yaml` for it.
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/HuNTer8272/housie)
-
-Or, in the Render dashboard, choose **New → Blueprint** and pick this repo.
-
-On the free plan the server sleeps after about 15 minutes with no visitors. The next visitor waits up to a minute while it wakes, and tables in progress are lost.
-
 ## How it works
 
 - **Next.js** (App Router, React, TypeScript) serves the pages. **Socket.io** runs in the same Node process ([`server.ts`](server.ts)).
