@@ -1,6 +1,6 @@
 # Housie
 
-**Online housie (tambola) for you and your friends.** Open a table, share a 5-letter code, and race to Full House. No sign-up, nothing to install. It runs in the browser on desktop and mobile.
+**Online housie for you and your friends.** Open a table, share a 5-letter code, and race to Full House. No sign-up, nothing to install. It runs in the browser on desktop and mobile.
 
 ![Housie home screen](docs/home.png)
 
